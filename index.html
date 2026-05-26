@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abeer Uddin Syed — Computer Scientist</title>
+  <meta name="description" content="Portfolio of Abeer Uddin Syed — CS graduate at the University of North Texas. Machine learning, data, and the occasional guitar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+
+  <!-- Aurora canvas backdrop -->
+  <canvas class="aurora" id="aurora" aria-hidden="true"></canvas>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-count" id="loader-count">00</span>
+      <span class="loader-bar"><span class="loader-bar-fill" id="loader-bar"></span></span>
+      <span class="loader-label">Loading the archive</span>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <a href="#top" class="nav-mark" data-magnetic>
+      <span class="nav-mark-letter">A</span>
+      <span class="nav-mark-letter">U</span>
+      <span class="nav-mark-letter">S</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" data-link>About</a></li>
+      <li><a href="#work" data-link>Work</a></li>
+      <li><a href="#skills" data-link>Skills</a></li>
+      <li><a href="#interests" data-link>Curiosities</a></li>
+      <li><a href="#contact" data-link>Contact</a></li>
+    </ul>
+    <a href="Resumeabeer.pdf" target="_blank" rel="noopener" class="nav-cta" data-magnetic>
+      <span>Résumé</span>
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+    </a>
+  </nav>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-meta">
+        <span class="hero-meta-line"></span>
+        <span class="hero-meta-text">PORTFOLIO &middot; MMXXV</span>
+      </div>
+
+      <h1 class="hero-title" aria-label="Abeer Uddin Syed">
+        <span class="hero-line" data-reveal>
+          <span class="word">Abeer</span>
+          <span class="word">Uddin</span>
+        </span>
+        <span class="hero-line italic" data-reveal>
+          <span class="word">Syed.</span>
+        </span>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-tagline" data-reveal>
+          Computer scientist at the University of North Texas — building with data,
+          drawn to the shape of patterns. Equally at home in a Jupyter notebook,
+          a Jungian footnote, or the fret of a guitar.
+        </p>
+
+        <div class="hero-stats" data-reveal>
+          <div class="stat">
+            <span class="stat-num" data-count="3.3">0.0</span>
+            <span class="stat-label">GPA · BSc CS</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="2025">0000</span>
+            <span class="stat-label">UNT — Graduating</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="7">0</span>
+            <span class="stat-label">Languages &amp; Frameworks</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>SCROLL</span>
+        <svg viewBox="0 0 24 24" width="12" height="40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2v36M6 32l6 6 6-6"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="section-label" data-reveal><span>01</span><span>The Person</span></div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-reveal>
+            Abeer reads code the way he reads <em>Aion</em> — looking for the symbol underneath the symbol.
+            His coursework at UNT pulls from <strong>Machine Learning</strong>, <strong>Big Data
+            Analytics</strong>, and <strong>Probability &amp; Discrete Math</strong>, but his curiosity
+            never stays put in a syllabus.
+          </p>
+          <p data-reveal>
+            Before computer science, there was the family business in Karachi — three years negotiating
+            ad placements, building client trust, and learning that the best technical solution still
+            needs a human on the other side of the table.
+          </p>
+          <p data-reveal>
+            Today: scikit-learn pipelines on weekdays, Jungian archetypes on the side, and a guitar
+            within arm's reach.
+          </p>
+        </div>
+
+        <aside class="about-card" data-reveal>
+          <div class="about-card-header">
+            <span class="dot"></span>
+            <span>SNAPSHOT</span>
+          </div>
+          <dl class="about-dl">
+            <div><dt>Based in</dt><dd>Irving, Texas</dd></div>
+            <div><dt>Studying</dt><dd>BSc Computer Science</dd></div>
+            <div><dt>School</dt><dd>UNT, College of Engineering</dd></div>
+            <div><dt>Honor</dt><dd>Yasmin &amp; Gupta Endowed Scholarship</dd></div>
+            <div><dt>Status</dt><dd><span class="pulse"></span>Open to opportunities</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Work / Projects -->
+    <section class="work" id="work">
+      <div class="section-label" data-reveal><span>02</span><span>Selected Work</span></div>
+
+      <article class="project-feature" data-reveal>
+        <div class="project-feature-art">
+          <div class="phone-mock">
+            <div class="phone-screen">
+              <div class="phone-bar"></div>
+              <div class="phone-route">
+                <svg viewBox="0 0 200 280" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="rg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="#e8a23c"/>
+                      <stop offset="1" stop-color="#e8a23c" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="0" y="0" width="200" height="280" fill="#0d0d10"/>
+                  <g stroke="#222" stroke-width="0.5">
+                    <path d="M0 60 L200 60"/><path d="M0 120 L200 120"/>
+                    <path d="M0 180 L200 180"/><path d="M0 240 L200 240"/>
+                    <path d="M50 0 L50 280"/><path d="M120 0 L120 280"/>
+                  </g>
+                  <path class="route-path" d="M30 250 Q 60 200 90 180 T 150 90 T 180 40"
+                        fill="none" stroke="url(#rg)" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle class="route-pin" cx="30" cy="250" r="4" fill="#e8a23c"/>
+                  <circle class="route-end" cx="180" cy="40" r="5" fill="none" stroke="#e8a23c" stroke-width="2"/>
+                  <circle class="route-end-inner" cx="180" cy="40" r="2" fill="#e8a23c"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-feature-body">
+          <div class="project-eyebrow">
+            <span>iOS · Swift · Firebase</span>
+            <span class="dash"></span>
+            <span>May 2024</span>
+          </div>
+          <h3 class="project-title">
+            <span>Campus</span><span class="italic">Routing</span>
+          </h3>
+          <p class="project-desc">
+            An iOS app that turns the UNT campus into a navigable graph — pathing students from wherever
+            they are to the nearest vending machine. Built end-to-end in Swift and Xcode, instrumented
+            with Firebase Analytics, and iterated on real student usage data.
+          </p>
+          <ul class="project-tags">
+            <li>Swift</li><li>Xcode</li><li>Firebase Analytics</li><li>UX research</li>
+          </ul>
+          <div class="project-stats">
+            <div><span>01.</span> Routing across the full UNT campus footprint</div>
+            <div><span>02.</span> Firebase-driven iteration loop on real users</div>
+            <div><span>03.</span> Project coordination across the full lifecycle</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- More projects placeholder -->
+      <div class="project-grid">
+        <div class="project-card placeholder-card" data-reveal>
+          <span class="placeholder-num">02</span>
+          <h4>Next chapter</h4>
+          <p>A machine learning notebook → production write-up is in progress. Check back soon, or reach out for an early read.</p>
+          <span class="placeholder-tag">In progress</span>
+        </div>
+        <div class="project-card placeholder-card" data-reveal>
+          <span class="placeholder-num">03</span>
+          <h4>Big-data sketches</h4>
+          <p>Spark / Hadoop coursework writeups — distilled into something a hiring manager would actually want to read.</p>
+          <span class="placeholder-tag">Coming soon</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills marquee -->
+    <section class="skills" id="skills">
+      <div class="section-label" data-reveal><span>03</span><span>The Toolbelt</span></div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Python</span><span>·</span><span>C++</span><span>·</span><span>JavaScript</span><span>·</span>
+          <span>scikit-learn</span><span>·</span><span>pandas</span><span>·</span><span>NumPy</span><span>·</span>
+          <span>matplotlib</span><span>·</span><span>Spark</span><span>·</span><span>Hadoop</span><span>·</span>
+          <span>MongoDB</span><span>·</span><span>Swift</span><span>·</span><span>Git</span><span>·</span>
+          <span>HTML</span><span>·</span><span>CSS</span><span>·</span><span>APIs</span><span>·</span>
+          <span>Python</span><span>·</span><span>C++</span><span>·</span><span>JavaScript</span><span>·</span>
+          <span>scikit-learn</span><span>·</span><span>pandas</span><span>·</span><span>NumPy</span><span>·</span>
+          <span>matplotlib</span><span>·</span><span>Spark</span><span>·</span><span>Hadoop</span><span>·</span>
+          <span>MongoDB</span><span>·</span><span>Swift</span><span>·</span><span>Git</span><span>·</span>
+          <span>HTML</span><span>·</span><span>CSS</span><span>·</span><span>APIs</span><span>·</span>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-block" data-reveal>
+          <div class="skill-block-head">
+            <span class="num">01</span><span>Languages</span>
+          </div>
+          <ul>
+            <li>Python</li><li>C / C++</li><li>JavaScript</li>
+            <li>HTML &amp; CSS</li><li>Swift</li>
+          </ul>
+        </div>
+        <div class="skill-block" data-reveal>
+          <div class="skill-block-head">
+            <span class="num">02</span><span>Data &amp; ML</span>
+          </div>
+          <ul>
+            <li>scikit-learn</li><li>NumPy / pandas</li><li>matplotlib</li>
+            <li>Spark · Hadoop</li><li>MongoDB</li>
+          </ul>
+        </div>
+        <div class="skill-block" data-reveal>
+          <div class="skill-block-head">
+            <span class="num">03</span><span>Foundations</span>
+          </div>
+          <ul>
+            <li>OOP &amp; OOD</li><li>Data Structures</li><li>Algorithms</li>
+            <li>APIs · Git</li><li>Probability &amp; Discrete Math</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience timeline -->
+    <section class="experience" id="experience">
+      <div class="section-label" data-reveal><span>04</span><span>Trajectory</span></div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-year">2025</div>
+          <div class="timeline-body">
+            <h4>BSc Computer Science — UNT</h4>
+            <p>Graduating June 2025. Coursework concentrated in Machine Learning, Big Data Analytics, and Data Science Statistics. Yasmin &amp; Gupta Endowed Scholarship recipient.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-year">2024</div>
+          <div class="timeline-body">
+            <h4>Project Coordinator — CampusRouting</h4>
+            <p>Led an iOS routing app at UNT — Swift, Xcode, and Firebase Analytics — guiding students to vending machines across the campus.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-year">2018<span class="dash">—</span>2021</div>
+          <div class="timeline-body">
+            <h4>NATS Associates — Karachi</h4>
+            <p>Sales &amp; Administration. Drove a 35% increase in client acquisition through targeted advertising campaigns; managed client relationships and negotiated contracts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interests -->
+    <section class="interests" id="interests">
+      <div class="section-label" data-reveal><span>05</span><span>Curiosities</span></div>
+
+      <p class="interests-lede" data-reveal>
+        The off-the-clock list. The reason the work doesn't feel like work.
+      </p>
+
+      <div class="interests-grid">
+        <div class="interest-card" data-reveal>
+          <span class="interest-num">i.</span>
+          <h5>Data Structures &amp; Algorithms</h5>
+          <p>The grammar underneath the code.</p>
+        </div>
+        <div class="interest-card" data-reveal>
+          <span class="interest-num">ii.</span>
+          <h5>Machine Learning</h5>
+          <p>Where statistics turns into something that surprises you.</p>
+        </div>
+        <div class="interest-card" data-reveal>
+          <span class="interest-num">iii.</span>
+          <h5>Global Politics &amp; Foreign Relations</h5>
+          <p>Systems thinking, but with humans as the variables.</p>
+        </div>
+        <div class="interest-card" data-reveal>
+          <span class="interest-num">iv.</span>
+          <h5>Economics</h5>
+          <p>Incentives explain almost everything. Almost.</p>
+        </div>
+        <div class="interest-card" data-reveal>
+          <span class="interest-num">v.</span>
+          <h5>Music Theory &amp; Guitar</h5>
+          <p>Six strings, twelve notes, infinite ways to be wrong about it.</p>
+        </div>
+        <div class="interest-card" data-reveal>
+          <span class="interest-num">vi.</span>
+          <h5>Jungian Psychology</h5>
+          <p>Reading the shadow on the wall — and asking who's holding the lamp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="section-label" data-reveal><span>06</span><span>Get in Touch</span></div>
+
+      <h2 class="contact-headline" data-reveal>
+        Have a problem worth <span class="italic">thinking</span> about?
+      </h2>
+
+      <div class="contact-actions" data-reveal>
+        <a href="mailto:myfirsttax@gmail.com" class="contact-btn primary" data-magnetic>
+          <span>Write to Abeer</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <!-- TODO: replace href with Abeer's LinkedIn URL once provided -->
+        <a href="#" class="contact-btn" data-magnetic data-placeholder="linkedin">
+          <span>LinkedIn</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+        <!-- TODO: replace href with Abeer's GitHub URL once provided -->
+        <a href="#" class="contact-btn" data-magnetic data-placeholder="github">
+          <span>GitHub</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+
+      <ul class="contact-details" data-reveal>
+        <li>
+          <span class="contact-key">Email</span>
+          <a href="mailto:myfirsttax@gmail.com">myfirsttax@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-key">Phone</span>
+          <a href="tel:+14698411578">+1 469&middot;841&middot;1578</a>
+        </li>
+        <li>
+          <span class="contact-key">Where</span>
+          <span>Irving, Texas</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <span class="footer-mark">A·U·S</span>
+        <span class="footer-year">© 2025</span>
+      </div>
+      <div class="footer-center">
+        <span>Designed &amp; coded with care.</span>
+      </div>
+      <div class="footer-right">
+        <button class="footer-top" data-scrollto="#top">
+          Back to top
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- GSAP + Lenis from CDN, then our script -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

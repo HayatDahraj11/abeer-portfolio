@@ -1,0 +1,16 @@
+# Personal documents — do not commit
+Resumeabeer.pdf
+*.pdf
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS / misc
+Thumbs.db
